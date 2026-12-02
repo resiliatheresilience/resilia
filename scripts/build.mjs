@@ -20,7 +20,7 @@ await cp(path.join(root, "assets"), path.join(output, "assets"), { recursive: tr
 const articleDirectory = path.join(root, "resources");
 await cp(articleDirectory, path.join(output, "resources"), { recursive: true });
 
-for (const file of ["robots.txt", "sitemap.xml", "_headers"]) {
+for (const file of ["robots.txt", "sitemap.xml", "_headers", "_redirects"]) {
   await cp(path.join(root, file), path.join(output, file));
 }
 

@@ -1,0 +1,13 @@
+# Force legacy .html URLs to their clean canonical paths.
+/index.html / 301!
+/about.html /about 301!
+/services.html /services 301!
+/assessments.html /assessments 301!
+/workshops.html /workshops 301!
+/resources.html /resources 301!
+/referrals.html /referrals 301!
+/contact.html /contact 301!
+/book.html /book 301!
+/design-system.html /design-system 301!
+/resources/self-compassion-learning-to-stay-with-yourself.html /resources/self-compassion-learning-to-stay-with-yourself 301!
+/resources/maybe-resilience-doesnt-look-like-strength.html /resources/maybe-resilience-doesnt-look-like-strength/ 301!
