@@ -122,6 +122,10 @@
       border-color: rgba(62, 89, 108, 0.22);
     }
 
+    .article-card-full-link { color: inherit; text-decoration: none; }
+    .article-card-full-link:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 4px; }
+    .article-card-full-link .article-card-title { color: var(--color-primary-deep); }
+
     /* Article photography */
     .article-image {
       width: 100%;
@@ -169,6 +173,31 @@
       line-height: 1.25;
       margin-bottom: 0.85rem;
     }
+
+    .article-card-title a { color: inherit; }
+    .article-card-title a:hover { color: var(--color-primary); }
+    .article-image-link { display: block; }
+    .article-card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.2rem 1rem;
+      padding-top: 1rem;
+      color: var(--color-text-muted);
+      font-size: var(--font-size-xs);
+      line-height: 1.5;
+    }
+    .article-read-link {
+      display: inline-flex;
+      align-self: flex-start;
+      align-items: center;
+      gap: 0.45rem;
+      min-height: 44px;
+      margin-top: 0.5rem;
+      color: var(--color-primary-deep);
+      font-size: var(--font-size-sm);
+      font-weight: 600;
+    }
+    .article-read-link:hover { color: var(--color-primary); }
 
     .article-card-body {
       font-size: var(--font-size-sm);
@@ -330,41 +359,61 @@
 
         <div class="articles-grid">
 
-          <!-- Card 1 -->
-          <article class="article-card fade-in-up delay-1" aria-label="Coming Soon article on Emotional Wellbeing">
+          <!-- Latest article -->
+          <article class="article-card fade-in-up delay-1" aria-label="Self-Compassion: Learning to Stay With Yourself">
+            <a class="article-image article-image-link" href="resources/self-compassion-learning-to-stay-with-yourself.html" aria-label="Read Self-Compassion: Learning to Stay With Yourself">
+              <img src="assets/images/perspective-self-compassion.jpg" alt="Two hands gently holding a small heart" loading="lazy">
+            </a>
+            <div class="article-body">
+              <span class="article-topic-tag">Self-Compassion</span>
+              <h3 class="article-card-title"><a href="resources/self-compassion-learning-to-stay-with-yourself.html">Self-Compassion: Learning to Stay With Yourself</a></h3>
+              <p class="article-card-body">
+                At its simplest, compassion means responding to suffering with kindness, gentleness and empathy.
+              </p>
+              <div class="article-card-meta">
+                <span>Rutuja Aughade</span>
+                <time datetime="2026-09-30">September 30, 2026</time>
+              </div>
+              <a class="article-read-link" href="resources/self-compassion-learning-to-stay-with-yourself.html">Read Article <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <!-- New resilience reflection -->
+          <a class="article-card article-card-full-link fade-in-up delay-2" href="/resources/maybe-resilience-doesnt-look-like-strength/" aria-label="Read Maybe Resilience Doesn't Look Like Strength">
+            <div class="article-image">
+              <img src="assets/images/perspective-resilience.jpg" alt="A small green seedling growing among stones, symbolizing resilience" loading="lazy">
+            </div>
+            <div class="article-body">
+              <span class="article-topic-tag">Resilience</span>
+              <h3 class="article-card-title">Maybe Resilience Doesn't Look Like Strength</h3>
+              <p class="article-card-body">What if resilience isn't about bouncing back, but learning how to move forward?</p>
+              <div class="article-card-meta">
+                <span>Rutuja Aughade</span>
+                <time datetime="2026-10-03">October 03, 2026</time>
+              </div>
+              <span class="article-read-link">Read Article <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+
+          <!-- Card 2 -->
+          <article class="article-card fade-in-up delay-2" aria-label="Coming Soon article on Emotional Wellbeing">
             <div class="article-image">
               <img src="assets/images/perspective-emotional-wellbeing.jpg" alt="A colorful sculpture shaped like a head, suggesting the complexity of our inner world" loading="lazy">
             </div>
             <div class="article-body">
               <span class="article-topic-tag">Emotional Wellbeing</span>
               <h3 class="article-card-title">Coming Soon</h3>
-              <p class="article-card-body">
-                This article is being prepared. Check back here soon for new perspectives from Resilia.
-              </p>
+              <p class="article-card-body">This article is being prepared. Check back here soon for new perspectives from Resilia.</p>
             </div>
           </article>
 
-          <!-- Card 2 -->
-          <article class="article-card fade-in-up delay-2" aria-label="Coming Soon article on Resilience">
+          <!-- Card 3 -->
+          <article class="article-card fade-in-up delay-3" aria-label="Coming Soon article on Resilience">
             <div class="article-image">
               <img src="assets/images/perspective-resilience.jpg" alt="A small green seedling growing among stones, symbolizing resilience" loading="lazy">
             </div>
             <div class="article-body">
               <span class="article-topic-tag">Resilience</span>
-              <h3 class="article-card-title">Coming Soon</h3>
-              <p class="article-card-body">
-                This article is being prepared. Check back here soon for new perspectives from Resilia.
-              </p>
-            </div>
-          </article>
-
-          <!-- Card 3 -->
-          <article class="article-card fade-in-up delay-3" aria-label="Coming Soon article on Self-Compassion">
-            <div class="article-image">
-              <img src="assets/images/perspective-self-compassion.jpg" alt="Two hands gently holding a small heart, symbolizing care and self-compassion" loading="lazy">
-            </div>
-            <div class="article-body">
-              <span class="article-topic-tag">Self-Compassion</span>
               <h3 class="article-card-title">Coming Soon</h3>
               <p class="article-card-body">
                 This article is being prepared. Check back here soon for new perspectives from Resilia.
