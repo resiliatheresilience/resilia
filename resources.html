@@ -100,12 +100,13 @@
     /* ── Article Cards ── */
     .articles-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 2rem;
       margin-top: var(--space-2xl);
     }
 
     .article-card {
+      min-width: 0;
       background: #FFFFFF;
       border-radius: var(--radius-xl);
       border: 1px solid rgba(62, 89, 108, 0.1);
@@ -237,7 +238,7 @@
 
     /* Responsive */
     @media (max-width: 1024px) {
-      .articles-grid { grid-template-columns: 1fr 1fr; }
+      .articles-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
 
     @media (max-width: 640px) {
@@ -408,19 +409,6 @@
           </article>
 
           <!-- Card 3 -->
-          <article class="article-card fade-in-up delay-3" aria-label="Coming Soon article on Resilience">
-            <div class="article-image">
-              <img src="assets/images/perspective-resilience.jpg" alt="A small green seedling growing among stones, symbolizing resilience" loading="lazy">
-            </div>
-            <div class="article-body">
-              <span class="article-topic-tag">Resilience</span>
-              <h3 class="article-card-title">Coming Soon</h3>
-              <p class="article-card-body">
-                This article is being prepared. Check back here soon for new perspectives from Resilia.
-              </p>
-            </div>
-          </article>
-
         </div><!-- /.articles-grid -->
 
         <p class="articles-footnote fade-in-up">
