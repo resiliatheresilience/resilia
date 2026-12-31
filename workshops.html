@@ -15,13 +15,13 @@
        WORKSHOPS PAGE — LOCAL STYLES
        ============================================================ */
 
-    /* --- Page Hero (inner-page variant) --- */
+    /* --- Page Hero (inner-page variant, compact) --- */
     .page-hero {
       background: radial-gradient(circle at 80% 25%, rgba(62, 89, 108, 0.4) 0%, transparent 55%),
                   linear-gradient(135deg, #0B2142 0%, #143564 45%, #204E8A 80%, #3E72B0 100%), url("assets/images/site-gradient-bg.png") center / cover no-repeat;
       color: var(--color-text-on-dark);
-      padding-top: clamp(7.5rem, 6rem + 5vw, 10.5rem);
-      padding-bottom: clamp(4rem, 3rem + 3vw, 6.5rem);
+      padding-top: clamp(6rem, 5rem + 2.5vw, 7.25rem);
+      padding-bottom: clamp(2rem, 1.5rem + 1.5vw, 3rem);
       position: relative;
       overflow: hidden;
     }
@@ -72,10 +72,11 @@
 
     /* Hero image frame (right col) */
     .page-hero-image-frame {
-      border-radius: 36px 10px 36px 10px;
+      border-radius: 28px 10px 28px 10px;
       overflow: hidden;
       box-shadow: var(--shadow-elevated);
-      aspect-ratio: 4 / 4.2;
+      aspect-ratio: 16 / 9;
+      max-height: 210px;
       background: var(--color-primary-deep);
       border: 1px solid rgba(255, 255, 255, 0.13);
     }
@@ -397,6 +398,306 @@
       margin: 0 auto var(--space-xl) auto;
     }
 
+    /* --- HER MIND, HER WORLD — Featured Workshop --- */
+    .hmhw-card {
+      background: linear-gradient(145deg, #FFFFFF 0%, #FAF8F3 100%);
+      border-radius: var(--radius-xl);
+      border: 1px solid rgba(18, 63, 70, 0.14);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: minmax(260px, 380px) 1fr;
+      margin-top: var(--space-xl);
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .hmhw-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-elevated);
+    }
+
+    .hmhw-poster-wrap {
+      background: #F4EFE6;
+      padding: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-right: 1px solid rgba(18, 63, 70, 0.08);
+    }
+
+    .hmhw-poster-img {
+      width: 100%;
+      max-width: 340px;
+      height: auto;
+      border-radius: var(--radius-lg);
+      box-shadow: 0 12px 30px rgba(18, 63, 70, 0.16);
+      display: block;
+      object-fit: contain;
+    }
+
+    .hmhw-body {
+      padding: clamp(1.5rem, 1.2rem + 1.5vw, 2.5rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    .hmhw-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    .hmhw-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+    }
+
+    .hmhw-badge-teal {
+      background: rgba(18, 63, 70, 0.1);
+      color: #123F46;
+    }
+
+    .hmhw-badge-lavender {
+      background: rgba(149, 132, 184, 0.16);
+      color: #4B3D6B;
+    }
+
+    .hmhw-title {
+      font-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.35rem);
+      color: #123F46;
+      margin: 0.35rem 0 0.25rem;
+      line-height: 1.15;
+    }
+
+    .hmhw-subtitle {
+      font-size: 1.05rem;
+      color: #344B5A;
+      font-weight: 500;
+      margin-bottom: 0.35rem;
+    }
+
+    .hmhw-occasion {
+      font-size: 0.92rem;
+      color: var(--color-text-secondary);
+      margin-bottom: 0;
+    }
+
+    .hmhw-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.85rem;
+      background: rgba(212, 232, 224, 0.28);
+      border: 1px solid rgba(18, 63, 70, 0.1);
+      border-radius: var(--radius-lg);
+      padding: 1rem 1.15rem;
+    }
+
+    .hmhw-meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+
+    .hmhw-meta-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #344B5A;
+      font-weight: 700;
+    }
+
+    .hmhw-meta-value {
+      font-size: 0.94rem;
+      color: #123F46;
+      font-weight: 600;
+    }
+
+    .hmhw-pricing-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem 1.25rem;
+      padding: 0.85rem 1.15rem;
+      border-radius: var(--radius-md);
+      background: linear-gradient(90deg, rgba(18, 63, 70, 0.07) 0%, rgba(149, 132, 184, 0.12) 100%);
+      border-left: 4px solid #123F46;
+    }
+
+    .hmhw-price-early {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #123F46;
+    }
+
+    .hmhw-price-regular {
+      font-size: 0.92rem;
+      color: #344B5A;
+    }
+
+    .hmhw-seats-note {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #6B3F5E;
+      margin-left: auto;
+    }
+
+    .hmhw-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      align-items: center;
+    }
+
+    .hmhw-btn-register {
+      background: #123F46;
+      color: #FFFFFF;
+      border: 1px solid #123F46;
+      padding: 0.85rem 1.65rem;
+      border-radius: var(--radius-pill);
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      transition: background 0.25s ease, transform 0.25s ease;
+    }
+
+    .hmhw-btn-register:hover {
+      background: #0D2E33;
+      transform: translateY(-2px);
+    }
+
+    .hmhw-btn-knowmore {
+      background: transparent;
+      color: #123F46;
+      border: 1.5px solid #123F46;
+      padding: 0.8rem 1.45rem;
+      border-radius: var(--radius-pill);
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .hmhw-btn-knowmore:hover {
+      background: rgba(18, 63, 70, 0.08);
+    }
+
+    /* Expanded Detail Panel */
+    .hmhw-details {
+      margin-top: 1.5rem;
+      background: #FFFFFF;
+      border-radius: var(--radius-xl);
+      border: 1px solid rgba(18, 63, 70, 0.14);
+      box-shadow: var(--shadow-card);
+      padding: clamp(1.5rem, 1.2rem + 1.5vw, 2.5rem);
+      display: none;
+    }
+
+    .hmhw-details.is-open {
+      display: block;
+    }
+
+    .hmhw-details-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.95fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .hmhw-desc p {
+      color: var(--color-text-secondary);
+      line-height: 1.75;
+      margin-bottom: 0.95rem;
+      font-size: 0.98rem;
+    }
+
+    .hmhw-desc-lead {
+      font-size: 1.08rem !important;
+      font-weight: 600;
+      color: #123F46 !important;
+    }
+
+    .hmhw-facilitator-card {
+      background: #FAF8F3;
+      border: 1px solid rgba(18, 63, 70, 0.12);
+      border-radius: var(--radius-lg);
+      padding: 1.35rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .hmhw-facilitator-img {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #123F46;
+      flex-shrink: 0;
+    }
+
+    .hmhw-contact-box {
+      background: rgba(52, 75, 90, 0.05);
+      border-radius: var(--radius-lg);
+      padding: 1.25rem;
+      font-size: 0.9rem;
+      color: #344B5A;
+    }
+
+    .hmhw-contact-box a {
+      color: #123F46;
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    @media (max-width: 900px) {
+      .hmhw-card {
+        grid-template-columns: 1fr;
+      }
+      .hmhw-poster-wrap {
+        border-right: none;
+        border-bottom: 1px solid rgba(18, 63, 70, 0.08);
+      }
+      .hmhw-details-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .hmhw-meta-grid {
+        grid-template-columns: 1fr;
+      }
+      .hmhw-seats-note {
+        margin-left: 0;
+        width: 100%;
+      }
+      .hmhw-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .hmhw-btn-register,
+      .hmhw-btn-knowmore {
+        width: 100%;
+      }
+    }
+
     /* --- Final CTA Section --- */
     .workshops-final-cta {
       text-align: center;
@@ -548,6 +849,158 @@
     </section>
 
     <!-- ==========================================================================
+         05 — UPCOMING WORKSHOPS (HER MIND, HER WORLD)
+         ========================================================================== -->
+    <section id="her-mind-her-world" class="section-padding bg-linen" aria-labelledby="upcoming-heading">
+      <div class="container">
+        <div class="section-header-centred fade-in-up">
+          <div class="eyebrow">UPCOMING WORKSHOP</div>
+          <h2 id="upcoming-heading">Upcoming Workshops</h2>
+        </div>
+
+        <article class="hmhw-card fade-in-up delay-1" aria-label="HER MIND, HER WORLD Workshop">
+          <div class="hmhw-poster-wrap">
+            <img
+              src="assets/images/her-mind-her-world-poster.jpg"
+              alt="HER MIND, HER WORLD — Understanding Emotions, Building Healthy Relationships workshop poster"
+              class="hmhw-poster-img"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="hmhw-body">
+            <div>
+              <div class="hmhw-badges">
+                <span class="hmhw-badge hmhw-badge-teal">National Girl Child Day Special</span>
+                <span class="hmhw-badge hmhw-badge-lavender">Online &bull; Google Meet</span>
+              </div>
+              <h3 class="hmhw-title">HER MIND, HER WORLD</h3>
+              <p class="hmhw-subtitle">Understanding Emotions. Building Healthy Relationships.</p>
+              <p class="hmhw-occasion">A special interactive workshop by RESILIA on the occasion of National Girl Child Day.</p>
+            </div>
+
+            <div class="hmhw-meta-grid">
+              <div class="hmhw-meta-item">
+                <span class="hmhw-meta-label">Date</span>
+                <span class="hmhw-meta-value">24 January 2027 (Sunday)</span>
+              </div>
+              <div class="hmhw-meta-item">
+                <span class="hmhw-meta-label">Time</span>
+                <span class="hmhw-meta-value">4:00 PM &ndash; 6:00 PM IST</span>
+              </div>
+              <div class="hmhw-meta-item">
+                <span class="hmhw-meta-label">Mode</span>
+                <span class="hmhw-meta-value">Online &ndash; Google Meet</span>
+              </div>
+              <div class="hmhw-meta-item">
+                <span class="hmhw-meta-label">Facilitator</span>
+                <span class="hmhw-meta-value">Rutuja Aughade</span>
+              </div>
+            </div>
+
+            <div class="hmhw-pricing-bar">
+              <span class="hmhw-price-early">Early Bird Fee: ₹399 <small style="font-weight: 500;">(until 15 Jan 2027)</small></span>
+              <span class="hmhw-price-regular">Regular Fee: ₹499</span>
+              <span class="hmhw-seats-note">Limited seats available</span>
+            </div>
+
+            <div class="hmhw-actions">
+              <a
+                href="https://forms.gle/TKZKbzFSYjir4XBd6"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="hmhw-btn-register"
+              >REGISTER NOW</a>
+              <button
+                type="button"
+                id="hmhw-know-more-btn"
+                class="hmhw-btn-knowmore"
+                aria-expanded="false"
+                aria-controls="hmhw-details-panel"
+              >Know More</button>
+            </div>
+          </div>
+        </article>
+
+        <div id="hmhw-details-panel" class="hmhw-details" role="region" aria-label="HER MIND, HER WORLD Workshop Details">
+          <div class="hmhw-details-grid">
+            <div class="hmhw-desc">
+              <h3 style="color: #123F46; margin-bottom: 0.75rem;">HER MIND, HER WORLD</h3>
+              <p class="hmhw-desc-lead">Because understanding yourself is just as important as understanding the world around you.</p>
+              <p>How well do you really understand your emotions, thoughts, body and the changes you experience as a girl?</p>
+              <p>From navigating emotions and self-image to understanding your mind and building a healthier relationship with yourself, there's so much about growing up that deserves an open conversation!</p>
+              <p>HER MIND, HER WORLD is an interactive space to learn, explore, ask questions and understand yourself better.</p>
+              <p>Whether you're a school student, adolescent or college-going girl, this space is for you!</p>
+
+              <div class="hmhw-actions" style="margin-top: 1.5rem;">
+                <a
+                  href="https://forms.gle/TKZKbzFSYjir4XBd6"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="hmhw-btn-register"
+                >SECURE YOUR SPOT</a>
+                <a
+                  href="https://forms.gle/TKZKbzFSYjir4XBd6"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="hmhw-btn-knowmore"
+                  style="text-decoration: none;"
+                >JOIN THE WORKSHOP</a>
+              </div>
+            </div>
+
+            <div>
+              <div class="hmhw-facilitator-card">
+                <img
+                  src="assets/images/rutuja-aughade.jpg"
+                  alt="Rutuja Aughade — Psychologist &amp; Workshop Facilitator"
+                  class="hmhw-facilitator-img"
+                  loading="lazy"
+                >
+                <div>
+                  <div style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: #344B5A; font-weight: 700;">Facilitator</div>
+                  <h4 style="margin: 0.15rem 0; color: #123F46;">Rutuja Aughade</h4>
+                  <p style="margin: 0; font-size: 0.88rem; color: var(--color-text-secondary);">Psychologist &amp; Workshop Facilitator</p>
+                </div>
+              </div>
+
+              <div class="hmhw-contact-box">
+                <h4 style="margin: 0 0 0.6rem; color: #123F46; font-size: 1rem;">Queries &amp; Contact</h4>
+                <p style="margin: 0.3rem 0;">Phone: <a href="tel:+919892589501">+91 9892589501</a></p>
+                <p style="margin: 0.3rem 0;">Email: <a href="mailto:resilia.the.resilience@gmail.com">resilia.the.resilience@gmail.com</a></p>
+                <p style="margin: 0.3rem 0;">Website: <a href="https://resilia-the-resilience.netlify.app/" target="_blank" rel="noopener noreferrer">resilia-the-resilience.netlify.app</a></p>
+                <p style="margin: 0.3rem 0;">Instagram: <a href="https://instagram.com/resilia.the.resilience" target="_blank" rel="noopener noreferrer">@resilia.the.resilience</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      (function () {
+        var btn = document.getElementById("hmhw-know-more-btn");
+        var panel = document.getElementById("hmhw-details-panel");
+        if (!btn || !panel) return;
+        function openPanel() {
+          panel.classList.add("is-open");
+          btn.setAttribute("aria-expanded", "true");
+          btn.textContent = "Hide Details";
+        }
+        btn.addEventListener("click", function () {
+          var isOpen = panel.classList.toggle("is-open");
+          btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+          btn.textContent = isOpen ? "Hide Details" : "Know More";
+        });
+        if (window.location.hash === "#her-mind-her-world") {
+          openPanel();
+        }
+      })();
+    </script>
+
+    
+
+    <!-- ==========================================================================
          02 — INTRODUCTION
          ========================================================================== -->
     <section class="section-padding bg-ivory-warm" aria-labelledby="intro-heading">
@@ -690,59 +1143,6 @@
             </p>
           </article>
 
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         05 — UPCOMING WORKSHOPS (Coming Soon — elegant placeholder)
-         ========================================================================== -->
-    <section class="section-padding bg-linen" aria-labelledby="upcoming-heading">
-      <div class="container">
-        <div class="section-header-centred fade-in-up">
-          <div class="eyebrow">UPCOMING</div>
-          <h2 id="upcoming-heading">Upcoming Workshops</h2>
-        </div>
-
-        <div class="upcoming-wrapper fade-in-up delay-1">
-          <div class="coming-soon-card" role="region" aria-label="Workshop schedule announcement">
-
-            <!-- Gradient top stripe rendered via ::before -->
-            <div class="coming-soon-card-inner">
-
-              <!-- Botanical ornament -->
-              <div class="cs-ornament" aria-hidden="true">
-                <div class="cs-ornament-circle">
-                  <!-- Leaf / botanical SVG ornament -->
-                  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M18 32 C18 32 6 24 6 14 A12 12 0 0 1 18 4 A12 12 0 0 1 30 14 C30 24 18 32 18 32Z"
-                          fill="rgba(108,130,118,0.18)" stroke="var(--color-sage)" stroke-width="1.2"/>
-                    <path d="M18 32 L18 12" stroke="var(--color-sage)" stroke-width="1" stroke-linecap="round" opacity="0.7"/>
-                    <path d="M18 20 C14 17 10 18 8 16" stroke="var(--color-sage)" stroke-width="0.9" stroke-linecap="round" opacity="0.5"/>
-                    <path d="M18 24 C22 21 26 22 28 20" stroke="var(--color-sage)" stroke-width="0.9" stroke-linecap="round" opacity="0.5"/>
-                  </svg>
-                </div>
-                <div class="cs-ornament-line"></div>
-              </div>
-
-              <!-- Text content -->
-              <div class="cs-content">
-                <div class="cs-content-badge">
-                  <span class="cs-content-badge-dot" aria-hidden="true"></span>
-                  Upcoming
-                </div>
-
-                <h3 class="cs-title">Workshop Schedule Coming Soon</h3>
-
-                <p class="cs-body">
-                  Resilia workshops and psychoeducation sessions will be announced here. Follow along or get in touch to express interest or enquire about a bespoke session for your organisation or group.
-                </p>
-
-                <a href="/contact" class="btn btn-primary">Express Interest</a>
-              </div>
-
-            </div>
-          </div>
         </div>
       </div>
     </section>

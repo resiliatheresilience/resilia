@@ -250,6 +250,15 @@ class ResiliaRequestHandler(SimpleHTTPRequestHandler):
         self.send_header("Access-Control-Allow-Headers", "Content-Type")
         super().end_headers()
 
+    def do_GET(self):
+        parsed_url = urlparse(self.path)
+        path = parsed_url.path.rstrip("/")
+        if path and "." not in os.path.basename(path):
+            html_candidate = os.path.join(os.getcwd(), path.lstrip("/") + ".html")
+            if os.path.isfile(html_candidate):
+                self.path = path + ".html" + (f"?{parsed_url.query}" if parsed_url.query else "")
+        super().do_GET()
+
     def do_OPTIONS(self):
         self.send_response(204)
         self.end_headers()
